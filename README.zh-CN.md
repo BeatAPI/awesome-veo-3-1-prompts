@@ -1,8 +1,8 @@
-<p align="center"><a href="https://beatapi.io/veo-3.1-api?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-veo-3-1-prompts"><img src="./assets/readme-hero.webp" width="100%" alt="Veo 3.1 &amp; Google Flow Prompts by BeatAPI" /></a></p>
+<p align="center"><a href="https://beatapi.io/veo-3.1-api?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-veo-3-1-prompts"><img src="./assets/readme-hero.webp" width="100%" alt="Veo 3.1 &amp; Google Flow Prompts by BeatAPI" /></a></p>
 
 # Veo 3.1 提示词与 Google Flow 视频案例
 
-[**Veo 3.1 API**](https://beatapi.io/veo-3.1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-veo-3-1-prompts) · [Google Flow API 指南](https://beatapi.io/blog/google-flow-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-veo-3-1-prompts) · [全部 220 例](prompts/README.md) · [40 条原词](prompts/verbatim.md) · [English](README.md)
+[**Veo 3.1 API**](https://beatapi.io/veo-3.1-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-veo-3-1-prompts) · [Google Flow API 指南](https://beatapi.io/blog/google-flow-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-veo-3-1-prompts) · [全部 220 例](prompts/README.md) · [40 条原词](prompts/verbatim.md) · [English](README.md)
 
 从云端小狐狸到机械表特写，按画面找创作灵感。**220 条社区视频案例**来自 161 位作者，104 条仅提及 Veo 3.1，46 条涉及两者，70 条仅涉及 Google Flow。
 

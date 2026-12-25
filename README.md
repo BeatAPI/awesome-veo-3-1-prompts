@@ -1,8 +1,8 @@
-<p align="center"><a href="https://beatapi.io/veo-3.1-api?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-veo-3-1-prompts"><img src="./assets/readme-hero.webp" width="100%" alt="Veo 3.1 &amp; Google Flow Prompts by BeatAPI" /></a></p>
+<p align="center"><a href="https://beatapi.io/veo-3.1-api?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-veo-3-1-prompts"><img src="./assets/readme-hero.webp" width="100%" alt="Veo 3.1 &amp; Google Flow Prompts by BeatAPI" /></a></p>
 
 # Veo 3.1 Prompts & Google Flow Video Prompts
 
-[**Veo 3.1 API**](https://beatapi.io/veo-3.1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-veo-3-1-prompts) · [Google Flow API guide](https://beatapi.io/blog/google-flow-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-veo-3-1-prompts) · [All 220 cases](prompts/README.md) · [40 creator prompts](prompts/verbatim.md) · [简体中文](README.zh-CN.md)
+[**Veo 3.1 API**](https://beatapi.io/veo-3.1-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-veo-3-1-prompts) · [Google Flow API guide](https://beatapi.io/blog/google-flow-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-veo-3-1-prompts) · [All 220 cases](prompts/README.md) · [40 creator prompts](prompts/verbatim.md) · [简体中文](README.zh-CN.md)
 
 From a winged fox to a mechanical watch, explore **220 community video cases** from 161 creators. Sources cover Veo 3.1 alone (104), both tools (46) or Google Flow alone (70).
 
