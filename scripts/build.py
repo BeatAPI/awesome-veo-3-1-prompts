@@ -8,7 +8,7 @@ assert len(rows)==len({x['id'] for x in rows})==len({x['source_url'].split('/')[
 assert collections.Counter(x['topic'] for x in rows)=={'both':46,'google-flow':70,'veo-3.1':104}
 assert collections.Counter(x['prompt_status'] for x in rows)=={'verbatim':40,'incomplete':2,'source_only':178}
 index={int(x['id'][-3:]):x for x in rows}
-nav='?utm_source=github&utm_medium=readme&utm_campaign=awesome-veo-3-1-prompts'
+nav='?utm_source=github&utm_medium=referral&utm_campaign=awesome-veo-3-1-prompts'
 api='https://beatapi.io/veo-3.1-api'+nav
 blog='https://beatapi.io/blog/google-flow-api'+nav
 docs='https://beatapi.io/docs/api-reference/video-api/veo-3-1'
