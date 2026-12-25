@@ -30,7 +30,7 @@ for zh in (False,True):
 
 # {h1}
 
-[**Veo 3.1 API**]({api}) · [Google Flow API {'指南' if zh else 'guide'}]({blog}) · [{'全部 220 例' if zh else 'All 220 cases'}](prompts/README.md) · [{'40 条原词' if zh else '40 creator prompts'}](prompts/verbatim.md) · {alt}
+[**Veo 3.1 API**]({api}) · [{'全部 220 例' if zh else 'All 220 cases'}](prompts/README.md) · [Google Flow API {'指南' if zh else 'guide'}]({blog}) · [{'40 条原词' if zh else '40 creator prompts'}](prompts/verbatim.md) · {alt}
 
 """
  top+=('从云端小狐狸到机械表特写，按画面找创作灵感。**220 条社区视频案例**来自 161 位作者，104 条仅提及 Veo 3.1，46 条涉及两者，70 条仅涉及 Google Flow。\n\n点画面看案例，点作者看原帖。40 条附逐字提示词片段，其他案例保留来源。' if zh else 'From a winged fox to a mechanical watch, explore **220 community video cases** from 161 creators. Sources cover Veo 3.1 alone (104), both tools (46) or Google Flow alone (70).\n\nOpen a preview for details or follow the author to the original post. **40 cases** include verbatim prompt excerpts.')+'\n\n'
